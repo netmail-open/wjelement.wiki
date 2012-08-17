@@ -128,6 +128,11 @@ Functions which take a 'last' parameter allow enumeration of multiple matching e
     char * WJEString(WJElement container, char *path, WJEAction action, char *value);
     char * _WJEString(WJElement container, char *path, WJEAction action, WJElement *last, char *value);
 
+**WJEObject** - Access an object element
+
+    WJElement WJEObject(WJElement container, char *path, WJEAction action);
+    WJElement _WJEObject(WJElement container, char *path, WJEAction action, WJElement *last);
+
 **WJEArray** - Access an array element
 
     WJElement WJEArray(WJElement container, char *path, WJEAction action);
