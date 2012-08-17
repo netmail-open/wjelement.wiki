@@ -3,7 +3,7 @@ WJElement Synopsis
 ==================
 The WJElement interfaces allow you to load an entire JSON document into memory and to then access elements within it more easily.
 
-WJElement is built atop WJReader and WJWriter.
+WJElement is built atop [WJReader](wiki/WJReader-API) and [WJWriter](wiki/WJWriter-API).
 
 
 WJElement Data Types
@@ -74,13 +74,13 @@ WJElement Interfaces
 ====================
 Document/Element Management
 ---------------------------
-**WJEOpenDocument** - Load a WJElement object from the provided WJReader
+**WJEOpenDocument** - Load a WJElement object from the provided [WJReader](wiki/WJReader-API)
 
     WJElement WJEOpenDocument(WJReader reader, char *where, WJELoadCB loadcb, void *data);
 
 If a load callback is provided then it will be called before adding any new children, allowing the consumer to leave ignore specific elements of the hierarchy.
 
-**WJEWriteDocument** - Write a WJElement object to the provided WJWriter
+**WJEWriteDocument** - Write a WJElement object to the provided [WJWriter](wiki/WJWriter-API)
 
     XplBool WJEWriteDocument(WJElement document, WJWriter writer, char *name);
 
@@ -110,7 +110,7 @@ If a load callback is provided then it will be called before adding any new chil
 
 JSON Manipulation
 -----------------
-All JSON manipulation functions take a 'path' argument. This is a string as explained below, see WJElement Selectors
+All JSON manipulation functions take a 'path' argument. This is a string as explained below, see [WJElement Selectors]()
 
 Functions which take a 'last' parameter allow enumeration of multiple matching elements, if non-NULL is passed. Handy for looping through objects and arrays.
 
@@ -246,8 +246,8 @@ Debug
 
     void WJEDump(WJElement document);
 
-WJElement Selectors
-===================
+### WJElement Selectors ###
+===========================
 Elements within the hierarchy of a JSON document can be referenced using a path. Multiple levels of hierarchy can be referenced to find any element below the provided container. The following rules apply to any WJE functions that take a path argument.
 
 A child may be referenced with a alpha-numeric name, or a subscript within square brackets:
