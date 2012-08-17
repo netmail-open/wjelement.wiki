@@ -37,5 +37,5 @@ You are free and encouraged to add (and contribute back ;^) these features if yo
 
 Contact
 -------
-* Owen Swerkstrom <owens@netmail.com> - community/repository front-man, primary WJElementSchema author
-* Micah N Gorrell <micahg@netmail.com> - primary WJElement, WJReader, WJWriter author
+* Owen Swerkstrom <<owens@netmail.com>> - community/repository front-man, primary WJElementSchema author
+* Micah N Gorrell <<micahg@netmail.com>> - primary WJElement, WJReader, WJWriter author
