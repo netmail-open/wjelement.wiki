@@ -12,7 +12,7 @@ WJElement and its related libraries may be consumed in any project, open or clos
 
 API
 ---
-- [WJElement](WJElement-API) - flexible JSON manipulation
+- [WJElement](wiki/WJElement-API) - flexible JSON manipulation
 - WJReader - lightweight JSON reader
 - WJWriter - lightweight JSON writer
 
