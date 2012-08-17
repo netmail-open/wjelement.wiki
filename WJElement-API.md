@@ -8,7 +8,7 @@ WJElement is built atop WJReader and WJWriter.
 
 WJElement Data Types
 ====================
-WJElement is the main structure used for JSON documents. In most circumstances it will not be necessary to access anything within such a structure directly, but there are times when peeking at a JSON object's name or type (and other properties) comes in handy.
+**WJElement** is the main structure used for JSON documents. In most circumstances it will not be necessary to access anything within such a structure directly, but there are times when peeking at a JSON object's name or type (and other properties) comes in handy.
 
 From wjelemeht.h:
 
