@@ -246,8 +246,9 @@ Debug
 
     void WJEDump(WJElement document);
 
-### <a id="selectors">WJElement Selectors</a>
-============================================
+### <a id="selectors"></a>
+WJElement Selectors
+===================
 Elements within the hierarchy of a JSON document can be referenced using a path. Multiple levels of hierarchy can be referenced to find any element below the provided container. The following rules apply to any WJE functions that take a path argument.
 
 A child may be referenced with a alpha-numeric name, or a subscript within square brackets:
