@@ -15,7 +15,7 @@ API
 ---
 - [WJElement](wiki/WJElement-API) - flexible JSON manipulation
 - [WJReader](wiki/WJReader-API) - lightweight JSON reader
-- WJWriter - lightweight JSON writer
+- [WJWriter](wiki/WJWriter-API) - lightweight JSON writer
 
 Quirks
 ------
