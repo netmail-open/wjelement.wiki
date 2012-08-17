@@ -2,7 +2,7 @@
 WJElement - JSON manipulation in C
 ==================================
 
-WJElement is a very flexible JSON library developed by Messaging Architects. It was created for MA's "WARP" webserver, and is built on top of the (also- included) lower-level WJReader and WJWriter libraries.
+WJElement is a very flexible [JSON](http://json.org/) library developed by [Messaging Architects (AKA netmail)](http://netmail.com/). It was created for MA's "WARP" webserver, and is built on top of the (also-included) lower-level WJReader and WJWriter libraries.
 
 * WJReader and WJWriter are optimized for speed and memory-efficiency.
 * WJElement focuses on flexibility and handy features, allowing C code to manipulate JSON documents with as few statements (fewer, sometimes!) as JavaScript itself.
@@ -25,7 +25,7 @@ In the spirit of being upfront, and to help you guage whether WJElement is right
   - Many functions return TRUE on success. Deal. :^)
 + Floating-point number values (unimplemented)
   - WJElement does not support floats, because we don't need them, at least not yet.
-+ Schema validation (useful, incomplete)
++ [Schema](http://json-schema.org/) validation (useful, incomplete)
   - "patternProperties" validation is unimplemented; JSON with invalid data in such a defined property will pass.
   - "format" validation on strings is unimplemented. The json-schema draft specification allows this to be missing, and so far, so do we.
   - "backlinks"... This is something we're making use of in netmail, but is not part of the base json-schema spec. You can safely ignore it (or dig in and use it, why not? :^)
