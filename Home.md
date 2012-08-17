@@ -19,7 +19,7 @@ API
 
 Quirks
 ------
-In the spirit of being upfront, and to help you guage whether WJElement is right for you without asking you to invest too much time, it should be noted that there are a few things this library currently does not do, or in a generally-useful fashion, or handles in a seemingly-awkward way...
+In the spirit of being upfront, and to help you guage whether WJElement is right for you without asking you to invest too much time, it should be noted that there are a few things this library currently does not do, or handles in a seemingly-awkward way...
 
 + XplBool return values
   - Many functions return TRUE on success. Deal. :^)
