@@ -16,6 +16,7 @@ API
 - [WJElement](wiki/WJElement-API) - flexible JSON manipulation
 - [WJReader](wiki/WJReader-API) - lightweight JSON reader
 - [WJWriter](wiki/WJWriter-API) - lightweight JSON writer
+You may also want to check out a quick [WJElement Example] to see how WJElement accomplishes JavaScript-like data manipulation in C.
 
 Quirks
 ------
