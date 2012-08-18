@@ -3,7 +3,7 @@ WJElement Synopsis
 ==================
 The WJElement interfaces allow you to load an entire JSON document into memory and to then access elements within it more easily.
 
-WJElement is built atop [WJReader](wiki/WJReader-API) and [WJWriter](wiki/WJWriter-API).
+WJElement is built atop [WJReader](WJReader-API) and [WJWriter](WJWriter-API).
 
 
 WJElement Data Types
