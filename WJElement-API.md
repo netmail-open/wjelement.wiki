@@ -110,7 +110,7 @@ If a load callback is provided then it will be called before adding any new chil
 
 JSON Manipulation
 -----------------
-All JSON manipulation functions take a 'path' argument. This is a string as explained below, see [WJElement Selectors](#selectors)
+All JSON manipulation functions take a 'path' argument. This is a string as explained below, see [WJElement Selectors]
 
 Functions which take a 'last' parameter allow enumeration of multiple matching elements, if non-NULL is passed. Handy for looping through objects and arrays.
 
