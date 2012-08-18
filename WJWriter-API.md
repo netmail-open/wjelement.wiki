@@ -9,7 +9,7 @@ WJWriter Data Types
 **WJWriter** is The WJWriter document, the library's primary structure
 
 From wjwriter.h:
-
+```c
     typedef struct {
         XplBool                pretty;
 
@@ -31,7 +31,7 @@ From wjwriter.h:
         } user;
     } WJWriterPublic;
     typedef WJWriterPublic*    WJWriter;
-
+```
 **WJWriteCallback** - Generic data writer (to file, socket, encoder, etc.)
 
     typedef size_t (* WJWriteCallback)(char *data, size_t size, void *writedata);
