@@ -1,5 +1,6 @@
 The following JavaScript code...
 
+```javascript
     var doc = {
         "name": "Serenity",
         "class": "firefly",
@@ -36,9 +37,11 @@ The following JavaScript code...
     }
 
     console.log(JSON.stringify(doc));
+```
 
 ...is functionally the same as the following C code using WJElement:
 
+```c
     WJElement doc = NULL;
     WJElement person = NULL;
 
@@ -73,5 +76,6 @@ The following JavaScript code...
 
     WJEDump(doc);
     WJECloseDocument(doc);
+```
 
 Notice how similar the code is both in length and clarity.  In fact, using [WJElement Selectors](WJElement-Selectors) can make finding and manipulating JSON data even easier and faster in C than in JS!
