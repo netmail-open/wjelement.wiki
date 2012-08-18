@@ -12,18 +12,18 @@ WJReader Data Types
 **WJReader** is The WJReader document, the library's primary structure
 
 From wjreader.h:
-
+```c
     typedef struct {
         uint32                  depth;
         uint32                  maxdepth;
         void                    *userdata;
     } WJReaderPublic;
     typedef WJReaderPublic *    WJReader;
-
+```
 **WJRType** specifies the type of a value being read.
 
 From wjreader.h:
-
+```c
     typedef enum {
         WJR_TYPE_OBJECT         = 'O',
         WJR_TYPE_ARRAY          = 'A',
@@ -38,7 +38,7 @@ From wjreader.h:
 
         WJR_TYPE_UNKNOWN        = '?'
     } WJRType;
-
+```
 **WJReadCallback** - Generic data reader (from file, socket, decoder, etc.)
 
     typedef size_t (* WJReadCallback)(char *data, size_t length, size_t seen, void *userdata);
