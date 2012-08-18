@@ -21,11 +21,13 @@ The following Javascript code...
             }
         ]
     };
+
     var person = null;
     for(i in doc.crew) {
         person = doc.crew[i];
         console.log(person.name +" ("+ person.job +") is "+ (2517 - person.born));
     }
+
     console.log(JSON.stringify(doc));
 
 ...is functionally the same as the following C code using WJElement:
