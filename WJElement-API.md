@@ -12,6 +12,7 @@ WJElement Data Types
 
 From wjelemeht.h:
 
+```c
     typedef struct WJElementPublic {
         char                            *name;
         WJRType                         type;
@@ -44,17 +45,20 @@ From wjelemeht.h:
         XplBool                         (* freecb)(struct WJElementPublic *);
     } WJElementPublic;
     typedef WJElementPublic *            WJElement;
+```
 
 WJEAction specifies which operation to carry out when calling the JSON manipulation functions.
 
 From wjelemeht.h:
 
+```c
     typedef enum {
         WJE_GET = 0,
         WJE_SET,
         WJE_NEW,
         WJE_MOD
     } WJEAction;
+```
 
 + WJE_GET
   - Return the value of an element. If the element does not exist then the provided default value will be returned.
@@ -129,10 +133,10 @@ Functions which take a 'last' parameter allow enumeration of multiple matching e
     char * _WJEString(WJElement container, char *path, WJEAction action, WJElement *last, char *value);
 
 **WJEObject** - Access an object element
-
+```c
     WJElement WJEObject(WJElement container, char *path, WJEAction action);
     WJElement _WJEObject(WJElement container, char *path, WJEAction action, WJElement *last);
-
+```
 **WJEArray** - Access an array element
 
     WJElement WJEArray(WJElement container, char *path, WJEAction action);
