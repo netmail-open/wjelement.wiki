@@ -74,4 +74,4 @@ The following JavaScript code...
     WJEDump(doc);
     WJECloseDocument(doc);
 
-Notice how similar the code is both in length and clarity.  In fact, using [WJElement Selectors] can make finding and manipulating JSON data even easier and faster in C than in JS!
+Notice how similar the code is both in length and clarity.  In fact, using [WJElement Selectors](wiki/WJElement-Selectors) can make finding and manipulating JSON data even easier and faster in C than in JS!
