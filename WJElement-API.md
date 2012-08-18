@@ -78,13 +78,13 @@ WJElement Interfaces
 ====================
 Document/Element Management
 ---------------------------
-**WJEOpenDocument** - Load a WJElement object from the provided [WJReader](wiki/WJReader-API)
+**WJEOpenDocument** - Load a WJElement object from the provided [WJReader](WJReader-API)
 
     WJElement WJEOpenDocument(WJReader reader, char *where, WJELoadCB loadcb, void *data);
 
 If a load callback is provided then it will be called before adding any new children, allowing the consumer to leave ignore specific elements of the hierarchy.
 
-**WJEWriteDocument** - Write a WJElement object to the provided [WJWriter](wiki/WJWriter-API)
+**WJEWriteDocument** - Write a WJElement object to the provided [WJWriter](WJWriter-API)
 
     XplBool WJEWriteDocument(WJElement document, WJWriter writer, char *name);
 
