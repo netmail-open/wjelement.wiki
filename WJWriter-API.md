@@ -95,6 +95,8 @@ JSON Values
 
 These WJWriter functions write a value to the document. If any values are written that are a direct child of an object then a non-NULL name MUST be provided. If any values are written that are a direct child of an array then a non-NULL name MUST NOT be provided.
 
+A string value may be written in multiple pieces. A JSON string will be started with the first call to WJWString, or WJWStringN and the string will not be completed until the "done" argument is set to TRUE or there is a call to write a non-string type value.
+
     XplBool WJWStringN(char *name, char *value, size_t length, XplBool done, WJWriter doc);
     XplBool WJWString(char *name, char *value, XplBool done, WJWriter doc);
     XplBool WJWBoolean(char *name, XplBool value, WJWriter doc);
