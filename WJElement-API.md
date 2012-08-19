@@ -82,7 +82,7 @@ Document/Element Management
 
     WJElement WJEOpenDocument(WJReader reader, char *where, WJELoadCB loadcb, void *data);
 
-If a load callback is provided then it will be called before adding any new children, allowing the consumer to leave ignore specific elements of the hierarchy.
+If a load callback is provided then it will be called before adding any new children, allowing the consumer to leave specific elements of the hierarchy.
 
 **WJEWriteDocument** - Write a WJElement object to the provided [WJWriter](WJWriter-API)
 
