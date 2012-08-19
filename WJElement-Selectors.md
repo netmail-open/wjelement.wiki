@@ -2,6 +2,7 @@ Elements within the hierarchy of a JSON document can be referenced using a path.
 
 A child may be referenced with a alpha-numeric name, or a subscript within square brackets:
 
+    foo
     ["foo"]
 
 Additional levels of heirarchy can be referenced by appending an additional subscript, or appending a dot and an additional alpha-numeric name:
@@ -9,7 +10,7 @@ Additional levels of heirarchy can be referenced by appending an additional subs
     one.two.three.four
     one["two"]["three"].four
 
-Subscripts may contain double quoted names. Any special characters, (including .[]*?"'\) can be included by prefixing with a \.
+Subscripts may contain double quoted names. Any special characters, (including .[]*?"'\\) can be included by prefixing with a \\.
 
     foo["bar.smeg"]
     foo["something with a \"quote\""]
