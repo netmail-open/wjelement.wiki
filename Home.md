@@ -13,10 +13,10 @@ WJElement and its related libraries may be consumed in any project, open or clos
 
 API
 ---
-+ [WJElement](wiki/WJElement-API) - flexible JSON manipulation
+- [WJElement](wiki/WJElement-API) - flexible JSON manipulation
   - [WJElement Selectors](wiki/WJElement-Selectors) - Syntax for referencing JSON elements
-+ [WJReader](wiki/WJReader-API) - lightweight JSON reader
-+ [WJWriter](wiki/WJWriter-API) - lightweight JSON writer
+- [WJReader](wiki/WJReader-API) - lightweight JSON reader
+- [WJWriter](wiki/WJWriter-API) - lightweight JSON writer
 
 You may also want to check out a quick [WJElement Example](wiki/WJElement-Example) to see how WJElement accomplishes JavaScript-like data manipulation in C.
 
@@ -29,7 +29,6 @@ In the spirit of being upfront, and to help you guage whether WJElement is right
 + Floating-point number values (unimplemented)
   - WJElement does not support floats, because we don't need them, at least not yet.
 + [Schema](http://json-schema.org/) validation (useful, incomplete)
-  - "patternProperties" validation is unimplemented; JSON with invalid data in such a defined property will pass.
   - "format" validation on strings is unimplemented. The json-schema draft specification allows this to be missing, and so far, so do we.
   - "backlinks"... This is something we're making use of in netmail, but is not part of the base json-schema spec. You can safely ignore it (or dig in and use it, why not? :^)
 + Libraries, headers (stubs and #define's)
