@@ -6,6 +6,7 @@ WJElement is a very flexible [JSON](http://json.org/) library developed by [Mess
 
 * WJReader and WJWriter are optimized for speed and memory-efficiency.
 * WJElement focuses on flexibility and handy features, allowing C code to manipulate JSON documents with as few statements (fewer, sometimes!) as JavaScript itself.
+  * WJElement provides almost-complete [JSON-schema](http://json-schema.org/) validation
 
 License
 -------
