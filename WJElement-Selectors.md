@@ -38,7 +38,7 @@ An empty subscript may be specified to reference all children.
 
     []
 
-A subscript of $ may be specified in actions perform creations to reference the item after the end of an array. This allows appending to an array.
+A subscript of $ may be specified in actions which perform creations to reference the item after the end of an array. This allows appending to an array.
 
     [$]
 
