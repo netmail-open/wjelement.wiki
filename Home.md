@@ -29,7 +29,8 @@ In the spirit of being upfront, and to help you guage whether WJElement is right
   - Many functions return TRUE on success. Deal. :^)
 + Floating-point number values (unimplemented)
   - WJElement does not support floats, because we don't need them, at least not yet.
-+ Schema "backlink"... This is something we're making use of in netmail, but is not part of the base [json-schema spec](http://json-schema.org/). You can safely ignore it (or dig in and use it, why not? :^)
++ Schema "backlink"
+  - This is something we're making use of in netmail, but is not part of the base [json-schema spec](http://json-schema.org/). You can safely ignore it (or dig in and use it, why not? :^)
 + Libraries, headers (stubs and #define's)
   - Xpl (cross-platform library) provides a consistent set of utility functions within netmail. WJElement uses a subset of these functions and definitions, so they have been included.
   - MemMgr (memory manager) provides optimized, slab-based memory management in netmail; for the sake of a general WJElement release, the MemMgr API simply calls malloc et al.
