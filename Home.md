@@ -6,7 +6,7 @@ WJElement is a very flexible [JSON](http://json.org/) library developed by [Mess
 
 * WJReader and WJWriter are optimized for speed and memory-efficiency.
 * WJElement focuses on flexibility and handy features, allowing C code to manipulate JSON documents with as few statements (fewer, sometimes!) as JavaScript itself.
-  * WJElement provides almost-complete [JSON-schema](http://json-schema.org/) validation
+  * WJElement provides complete [JSON-schema](http://json-schema.org/) validation
 
 License
 -------
@@ -29,14 +29,12 @@ In the spirit of being upfront, and to help you guage whether WJElement is right
   - Many functions return TRUE on success. Deal. :^)
 + Floating-point number values (unimplemented)
   - WJElement does not support floats, because we don't need them, at least not yet.
-+ [Schema](http://json-schema.org/) validation (useful, incomplete)
-  - "format" validation on strings is unimplemented. The json-schema draft specification allows this to be missing, and so far, so do we.
-  - "backlinks"... This is something we're making use of in netmail, but is not part of the base json-schema spec. You can safely ignore it (or dig in and use it, why not? :^)
++ Schema "backlink"... This is something we're making use of in netmail, but is not part of the base [json-schema spec](http://json-schema.org/). You can safely ignore it (or dig in and use it, why not? :^)
 + Libraries, headers (stubs and #define's)
   - Xpl (cross-platform library) provides a consistent set of utility functions within netmail. WJElement uses a subset of these functions and definitions, so they have been included.
   - MemMgr (memory manager) provides optimized, slab-based memory management in netmail; for the sake of a general WJElement release, the MemMgr API simply calls malloc et al.
 
-You are free and encouraged to add (and contribute back ;^) these features if you are so inclined. In most cases, there are comments or even empty code blocks, just waiting to be filled in. WJElement is great, but you can make it even better!
+You are free and encouraged to add and contribute features if you are so inclined.  In some cases, there are comments or even empty code blocks, just waiting to be filled in. WJElement is great, but you can make it even better!
 
 Contact
 -------
