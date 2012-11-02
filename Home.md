@@ -27,8 +27,8 @@ In the spirit of being upfront, and to help you guage whether WJElement is right
 
 + XplBool return values
   - Many functions return TRUE on success. Deal. :^)
-+ Floating-point number values (unimplemented)
-  - WJElement does not support floats, because we don't need them, at least not yet.
++ Floating-point number values
+  - WJElement now has support for floating point numbers, but it is basic and may require improvements
 + Schema "backlink"
   - This is something we're making use of in netmail, but is not part of the base [json-schema spec](http://json-schema.org/). You can safely ignore it (or dig in and use it, why not? :^)
 + Libraries, headers (stubs and #define's)
