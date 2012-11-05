@@ -167,6 +167,11 @@ Functions which take a 'last' parameter allow enumeration of multiple matching e
     uint64 WJEUInt64(WJElement container, char *path, WJEAction action, uint64 value);
     uint64 _WJEUInt64(WJElement container, char *path, WJEAction action, WJElement *last, uint64 value);
 
+**WJEDouble** - Access a number element, as a double (as in double-precision floating point)
+
+    double WJEDouble(WJElement container, char *path, WJEAction action, double value);
+    double _WJEDouble(WJElement container, char *path, WJEAction action, WJElement *last, double value);
+
 **WJEChild** - Find, create or update an element by name instead of path. This allows access to elements that would be difficult to reference by path.
 
     WJElement WJEChild(WJElement container, char *name, WJEAction action);
