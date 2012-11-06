@@ -23,21 +23,19 @@ You may also want to check out a quick [WJElement Example](wiki/WJElement-Exampl
 
 Quirks
 ------
-In the spirit of being upfront, and to help you guage whether WJElement is right for you without asking you to invest too much time, it should be noted that there are a few things this library currently does not do, or handles in a seemingly-awkward way...
+In the spirit of being upfront, and to help you guage whether WJElement is right for you without asking you to invest too much time, there are a few things to note about this library...
 
 + XplBool return values
   - Many functions return TRUE on success. Deal. :^)
-+ Floating-point number values
-  - WJElement now has support for floating point numbers, but it is basic and may require improvements
 + Schema "backlink"
-  - This is something we're making use of in netmail, but is not part of the base [json-schema spec](http://json-schema.org/). You can safely ignore it (or dig in and use it, why not? :^)
+  - This is something we're making use of in netmail, but is not part of the base [json-schema spec](http://json-schema.org/). You can safely ignore it (or dig in and use it, why not?)
 + Libraries, headers (stubs and #define's)
   - Xpl (cross-platform library) provides a consistent set of utility functions within netmail. WJElement uses a subset of these functions and definitions, so they have been included.
-  - MemMgr (memory manager) provides optimized, slab-based memory management in netmail; for the sake of a general WJElement release, the MemMgr API simply calls malloc et al.
+  - MemMgr (memory manager) provides optimized, slab-based memory management in netmail; for the sake of a general WJElement release, the MemMgr API simply wraps malloc et al.
 
-You are free and encouraged to add and contribute features if you are so inclined.  In some cases, there are comments or even empty code blocks, just waiting to be filled in. WJElement is great, but you can make it even better!
+You are free and encouraged to add and contribute features if you are so inclined.  WJElement is great, but you can make it even better!
 
 Contact
 -------
-* Owen Swerkstrom <<owens@netmail.com>> - community/repository front-man, primary WJElementSchema author
+* Owen Swerkstrom <<owens@netmail.com>> - community/repository front-man, WJElementSchema author
 * Micah N Gorrell <<micahg@netmail.com>> - primary WJElement, WJReader, WJWriter author
