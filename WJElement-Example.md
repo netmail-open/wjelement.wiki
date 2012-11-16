@@ -20,7 +20,8 @@ The following JavaScript code...
                 "job": "public relations"
                 "born": 2485
             }
-        ]
+        ],
+        "shiny": true
     };
     var person = null;
 
@@ -65,6 +66,8 @@ The following JavaScript code...
     WJEString(doc, "crew[-1].name", WJE_SET, "Jayne Cobb");
     WJEString(doc, "crew[-1].job", WJE_SET, "public relations");
     WJEInt64(doc, "crew[-1].born", WJE_SET, 2485);
+
+    WJEBool(doc, "shiny", WJE_SET, TRUE);
 
     WJEInt64(doc, "crew[].born == 2468", WJE_SET, 2486);  /* note: awesome! */
     WJECloseDocument(WJEGet(doc, "shiny", NULL));
