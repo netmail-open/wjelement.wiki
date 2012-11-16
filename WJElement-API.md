@@ -92,6 +92,8 @@ If a load callback is provided then it will be called before adding any new chil
 
     XplBool WJECloseDocument(WJElement document);
 
+WJECloseDocument is also used to delete/remove an item from a parent document: WJECloseDocument(WJEGet(...));
+
 **WJECopyDocument** - Duplicate an existing WJElement
 
     WJElement WJECopyDocument(WJElement to, WJElement from, WJELoadCB loadcb, void *data);
