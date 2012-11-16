@@ -24,12 +24,13 @@ The following JavaScript code...
     };
     var person = null;
 
-    for(i in doc.crew) {  /* note: tedious... */
+    for(i in doc.crew) {  // note: tedious...
         person = doc.crew[i];
         if(person.born == 2468) {
             person.born = 2486;
         }
     }
+    delete(doc.shiny);
 
     for(i in doc.crew) {
         person = doc.crew[i];
@@ -66,6 +67,7 @@ The following JavaScript code...
     WJEInt64(doc, "crew[-1].born", WJE_SET, 2485);
 
     WJEInt64(doc, "crew[].born == 2468", WJE_SET, 2486);  /* note: awesome! */
+    WJECloseDocument(WJEGet(doc, "shiny", NULL));
 
     while((person = _WJEObject(doc, "crew[]", WJE_GET, &person))) {
         printf("%s (%s) is %d\n",
