@@ -96,7 +96,7 @@ WJECloseDocument is also used to delete/remove an item from a parent document: W
 
 **WJECopyDocument** - Duplicate an existing WJElement
 
-    WJElement WJECopyDocument(WJElement to, WJElement from, WJELoadCB loadcb, void *data);
+    WJElement WJECopyDocument(WJElement to, WJElement from, WJECopyCB loadcb, void *data);
 
 If a copy callback is provided, then it will be called with each element in order to allow filtered copying on an element-by-element basis, using any criteria.
 
