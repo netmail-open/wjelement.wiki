@@ -78,15 +78,18 @@ WJElement Interfaces
 ====================
 Document/Element Management
 ---------------------------
+
 **WJEOpenDocument** - Load a WJElement object from the provided [WJReader](WJReader-API)
 
     WJElement WJEOpenDocument(WJReader reader, char *where, WJELoadCB loadcb, void *data);
 
 If a load callback is provided then it will be called before adding any new children, allowing the consumer to leave specific elements of the hierarchy.
 
+
 **WJEWriteDocument** - Write a WJElement object to the provided [WJWriter](WJWriter-API)
 
     XplBool WJEWriteDocument(WJElement document, WJWriter writer, char *name);
+
 
 **WJECloseDocument** - Destroy a WJElement object
 
@@ -94,27 +97,33 @@ If a load callback is provided then it will be called before adding any new chil
 
 WJECloseDocument is also used to delete/remove an item from a parent document: WJECloseDocument(WJEGet(...));
 
+
 **WJECopyDocument** - Duplicate an existing WJElement
 
     WJElement WJECopyDocument(WJElement to, WJElement from, WJECopyCB loadcb, void *data);
 
 If a copy callback is provided, then it will be called with each element in order to allow filtered copying on an element-by-element basis, using any criteria.
 
+
 **WJEDettach** - Remove a WJElement from it's parent (and siblings)
 
     XplBool WJEDettach(WJElement document);
+
 
 **WJEAttach** - Add a document to another document as a child
 
     XplBool WJEAttach(WJElement container, WJElement document);
 
+
 **WJERename** - Rename an element
 
     XplBool WJERename(WJElement document, const char *name);
 
+
 **WJMergeObjects** - Merge all fields from one object to another
 
     XplBool WJEMergeObjects(WJElement to, WJElement from, XplBool overwrite);
+
 
 JSON Manipulation
 -----------------
@@ -122,65 +131,78 @@ All JSON manipulation functions take a 'path' argument. This is a string as expl
 
 Functions which take a 'last' parameter allow enumeration of multiple matching elements, if non-NULL is passed. Handy for looping through objects and arrays.
 
+
 **WJEGet** - Find the first element within the hierarchy of a WJElement that matches the specified path.
 
     WJElement WJEGet(WJElement container, char *path, WJElement last);
+
 
 **WJEBool** - Access a boolean element
 
     XplBool WJEBool(WJElement container, char *path, WJEAction action, XplBool value);
     XplBool _WJEBool(WJElement container, char *path, WJEAction action, WJElement *last, XplBool value);
 
+
 **WJEString** - Access a string element
 
     char * WJEString(WJElement container, char *path, WJEAction action, char *value);
     char * _WJEString(WJElement container, char *path, WJEAction action, WJElement *last, char *value);
+
 
 **WJEObject** - Access an object element
 
     WJElement WJEObject(WJElement container, char *path, WJEAction action);
     WJElement _WJEObject(WJElement container, char *path, WJEAction action, WJElement *last);
 
+
 **WJEArray** - Access an array element
 
     WJElement WJEArray(WJElement container, char *path, WJEAction action);
     WJElement _WJEArray(WJElement container, char *path, WJEAction action, WJElement *last);
+
 
 **WJENull** - Access a null element
 
     WJElement WJENull(WJElement container, char *path, WJEAction action);
     WJElement _WJENull(WJElement container, char *path, WJEAction action, WJElement *last);
 
+
 **WJEInt32** - Access a number element, as a 32-bit integer
 
     int32 WJEInt32(WJElement container, char *path, WJEAction action, int32 value);
     int32 _WJEInt32(WJElement container, char *path, WJEAction action, WJElement *last, int32 value);
+
 
 **WJEUInt32** - Access a number element, as a 32-bit unsigned integer
 
     uint32 WJEUInt32(WJElement container, char *path, WJEAction action, uint32 value);
     uint32 _WJEUInt32(WJElement container, char *path, WJEAction action, WJElement *last, uint32 value);
 
+
 **WJEInt64** - Access a number element, as a 64-bit integer
 
     int64 WJEInt64(WJElement container, char *path, WJEAction action, int64 value);
     int64 _WJEInt64(WJElement container, char *path, WJEAction action, WJElement *last, int64 value);
+
 
 **WJEUInt64** - Access a number element, as a 64-bit unsigned integer
 
     uint64 WJEUInt64(WJElement container, char *path, WJEAction action, uint64 value);
     uint64 _WJEUInt64(WJElement container, char *path, WJEAction action, WJElement *last, uint64 value);
 
+
 **WJEDouble** - Access a number element, as a double (as in double-precision floating point)
 
     double WJEDouble(WJElement container, char *path, WJEAction action, double value);
     double _WJEDouble(WJElement container, char *path, WJEAction action, WJElement *last, double value);
+
 
 **WJEChild** - Find, create or update an element by name instead of path. This allows access to elements that would be difficult to reference by path.
 
     WJElement WJEChild(WJElement container, char *name, WJEAction action);
 
 Type specific actions may be done by passing the resulting WJElement and a NULL path to WJEBool(), WJENumber(), WJEString(), WJEObject(), WJEArray() or WJENull().
+
 
 Data Processing
 ---------------
