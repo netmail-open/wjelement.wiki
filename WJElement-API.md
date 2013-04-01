@@ -3,8 +3,9 @@ WJElement Synopsis
 ==================
 The WJElement interfaces allow you to load an entire JSON document into memory and to then access elements within it more easily.
 
-WJElement is built atop [WJReader](WJReader-API) and [WJWriter](WJWriter-API).
+WJElement uses UTF-8 encoding internally, as do the underlying [WJReader](WJReader-API) and [WJWriter](WJWriter-API) libraries.  Adding other unicode support to WJR/WJW would not take too much work.
 
+WJElement is thread-safe, though an individual WJElement document and its children should not be used across threads without locking.  WJElement does not provide locking, but its structure provides a handy client pointer which you may use for this or any other purpose.
 
 WJElement Data Types
 ====================
