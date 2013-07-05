@@ -10,7 +10,7 @@ WJElement is a very flexible [JSON](http://json.org/) library developed by [Mess
 
 License
 -------
-WJElement and its related libraries may be consumed in any project, open or closed, as outlined by the [GNU Lesser General Public License](http://www.gnu.org/licenses/lgpl.txt). Include it as-is and link to it from your code, massage it into your own statically-linked package, or use it in ways we haven't thought of. Read the docs/headers, have fun, and if you use it for something awesome, let us know about it! :^)
+WJElement and its related libraries may be consumed in any project, open or closed, as outlined by the [GNU Lesser General Public License](http://www.gnu.org/licenses/lgpl.txt) (any version). Include it as-is and link to it from your code, massage it into your own statically-linked package, or use it in ways we haven't thought of. Read the docs/headers, have fun, and if you use it for something awesome, let us know about it! :^)
 
 API
 ---
