@@ -6,7 +6,7 @@ WJElement is a very flexible [JSON](http://json.org/) library developed by [Mess
 
 * WJReader and WJWriter are optimized for speed and memory-efficiency.
 * WJElement focuses on flexibility and handy features, allowing C code to manipulate JSON documents with as few statements (fewer, sometimes!) as JavaScript itself.
-  * WJElement provides complete [JSON-schema](http://json-schema.org/) validation (draft [v3](https://tools.ietf.org/html/draft-zyp-json-schema-03); v4 support will be added ASAP)
+  * WJElement provides complete [JSON-schema](http://json-schema.org/) validation (draft [v3](https://tools.ietf.org/html/draft-zyp-json-schema-03); v4 will also be supported in the future).
 
 License
 -------
@@ -27,6 +27,8 @@ In the spirit of being upfront, and to help you guage whether WJElement is right
 
 + XplBool return values
   - Many functions return TRUE on success. Deal. :^)
++ JSON-Schema version
+  - The implemented [draft 3](https://tools.ietf.org/html/draft-zyp-json-schema-03) is now outdated, but will continue to be available (probably a build option) in WJE if and when support is added for newer versions.
 + Schema "backlink"
   - This is something we're making use of in netmail, but is not part of the base [json-schema spec](http://json-schema.org/). You can safely ignore it (or dig in and use it, why not?)
 + Libraries, headers (stubs and #define's)
