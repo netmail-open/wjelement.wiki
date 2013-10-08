@@ -40,4 +40,4 @@ You are free and encouraged to add and contribute features if you are so incline
 Contact
 -------
 * Owen Swerkstrom <<owens@netmail.com>> - community/repository front-man, WJElementSchema author
-* Micah N Gorrell <<micahg@netmail.com>> - primary WJElement, WJReader, WJWriter author
+* Micah N Gorrell &lt;micahg&#64;netmail.com&gt; - primary WJElement, WJReader, WJWriter author
