@@ -48,6 +48,7 @@ there is a match and that match has no children.
 
 For example, if an element named foo may either be a string or an array of
 strings you can enumerate all values using a selector of:
+
     foo|[]
 
 A NULL path refers to the container itself.
