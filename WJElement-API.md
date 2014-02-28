@@ -137,6 +137,7 @@ Functions which take a 'last' parameter allow enumeration of multiple matching e
 
     WJElement WJEGet(WJElement container, char *path, WJElement last);
 
+In cases where a direct child of the WJElement is needed, **WJEChild** may be more suitable, especially if the child's name begins with a non-alphanumeric character.
 
 **WJEBool** - Access a boolean element
 
@@ -198,7 +199,7 @@ Functions which take a 'last' parameter allow enumeration of multiple matching e
     double _WJEDouble(WJElement container, char *path, WJEAction action, WJElement *last, double value);
 
 
-**WJEChild** - Find, create or update an element by name instead of path. This allows access to elements that would be difficult to reference by path.
+**WJEChild** - Find, create or update an element by name instead of path. This allows access to elements that would be difficult to reference by path.  No selector syntax is used, so only direct children of the element can be found.
 
     WJElement WJEChild(WJElement container, char *name, WJEAction action);
 
