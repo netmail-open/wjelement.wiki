@@ -4,6 +4,7 @@ A child may be referenced with a alpha-numeric name, or a subscript within squar
 
     foo
     ["foo"]
+    ["$foo"]
 
 Additional levels of heirarchy can be referenced by appending an additional subscript, or appending a dot and an additional alpha-numeric name:
 
