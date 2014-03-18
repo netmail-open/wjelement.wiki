@@ -55,7 +55,7 @@ A buffersize of 0 will disable write buffering entirely. The write buffer used w
 
 **WJWOpenFILEDocument** - helper to write to an open FILE *.
 
-    WJWriter WJOpenFileDocument(XplBool pretty, FILE *file);
+    WJWriter WJOpenFILEDocument(XplBool pretty, FILE *file);
 
 An alternative method of opening a JSON document for writing, which will provide a proper callback for writing the data to an open FILE *.
 
