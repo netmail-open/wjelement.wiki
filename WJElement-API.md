@@ -92,6 +92,11 @@ If a load callback is provided then it will be called before adding any new chil
     XplBool WJEWriteDocument(WJElement document, WJWriter writer, char *name);
 
 
+**WJEWriteFILE** - Write a WJElement object to the provided FILE*
+
+    void WJEWriteFILE(WJElement document, FILE* fd);
+
+
 **WJECloseDocument** - Destroy a WJElement object
 
     XplBool WJECloseDocument(WJElement document);
