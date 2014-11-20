@@ -2,7 +2,7 @@
 WJElement - JSON manipulation in C
 ==================================
 
-WJElement is a very flexible [JSON](http://json.org/) library developed by [Messaging Architects (aka netmail)](http://netmail.com/). It was created for MA's "WARP" webserver, and is built on top of the (also-included) lower-level WJReader and WJWriter libraries.
+WJElement is a very flexible [JSON](http://json.org/) library developed by [Netmail (aka Messaging Architects)](http://netmail.com/).  It was created for our "WARP" webserver, and is built on top of the (also-included) lower-level WJReader and WJWriter libraries.
 
 * WJReader and WJWriter are optimized for speed and memory-efficiency.
 * WJElement focuses on flexibility and handy features, allowing C code to manipulate JSON documents with as few statements (fewer, sometimes!) as JavaScript itself.
@@ -11,6 +11,8 @@ WJElement is a very flexible [JSON](http://json.org/) library developed by [Mess
 License
 -------
 WJElement and its related libraries may be consumed in any project, open or closed, as outlined by the [GNU Lesser General Public License](http://www.gnu.org/licenses/lgpl.txt) (any version). Include it as-is and link to it from your code, massage it into your own statically-linked package, or use it in ways we haven't thought of. Read the docs/headers, have fun, and if you use it for something awesome, let us know about it! :^)
+
+Several people have asked about a static library exception for the sake of using WJElement on platforms where the use of user-modified libraries is problematic.  In those cases, we'd appreciate a mention/link in the credits, but go ahead.  You may also be interested in redistributing WJE under an older LGPL version.
 
 API
 ---
