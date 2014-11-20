@@ -1,3 +1,6 @@
+WJElement provides selection and validation using json-schema.  Note that the only fully-supported specification is draft 3 (as of this writing, draft 4 is current).  Schema using the draft 4 spec will validate, but support is still spotty (and patches are welcome!).
+
+
 Callbacks:
 
     typedef WJElement (* WJESchemaLoadCB)(const char *name, void *client, const char *file, const int line);
