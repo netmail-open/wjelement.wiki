@@ -1,4 +1,8 @@
-WJElement provides selection and validation using json-schema.  Note that the only fully-supported specification is draft 3 (as of this writing, draft 4 is current).  Schema using the draft 4 spec will validate, but support is still spotty (and patches are welcome!).
+WJElement provides selection and validation using json-schema.
+
+**Note**:
+  Json-schema draft 3 is fully supported.
+  Draft 4 support is in-progress and partially working. (Patches are welcome!)
 
 
 Callbacks:
