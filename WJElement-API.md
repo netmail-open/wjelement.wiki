@@ -8,7 +8,7 @@ WJElement is thread-safe, though an individual WJElement document and its childr
 
 Many WJE* functions use selector strings; see [WJElement Selectors](WJElement-Selectors).
 
-Schema validation is supported by WJESchema* functions; see [WJElement Schema](WJElement-Schema).
+Schema selection and validation is supported by WJESchema* functions; see [WJElement Schema](WJElement-Schema).
 
 WJElement Data Types
 ====================
