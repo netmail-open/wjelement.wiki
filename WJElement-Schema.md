@@ -1,6 +1,6 @@
 WJElement provides selection and validation using json-schema.
 
-**Note**:
+**Note**:  
 Json-schema draft 3 is fully supported.  
 Draft 4 support is in-progress and partially working. (Patches are welcome!)
 
