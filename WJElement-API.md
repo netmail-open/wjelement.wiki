@@ -237,6 +237,9 @@ WJESchemaLoadCB callbacks are used to fetch schema as needed. WJESchemaFreeCB ar
 
 Additional schema will be loaded via the load callback if needed. Any validation errors will be reported, printf-style, to errcb.
 
+If a the load callback is used to acquire schema but a NULL free callback is provided, WJECloseDocument will be used internally to release it.
+
+
 **WJESchemaIsType** - Determine if a document implements a specific schema.
 
     XplBool WJESchemaIsType(WJElement document, const char *type,
