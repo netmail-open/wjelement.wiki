@@ -83,6 +83,16 @@ WJElement Interfaces
 Document/Element Management
 ---------------------------
 
+**WJEParse** - Parse the provided JSON document and return the new WJElement
+
+    WJElement WJEParse(j) _WJEParse((j), '"');
+    WJElement _WJEParse(const char *json, char quote);
+
+The _WJEParse version can be used to parse a document with a non-standard quote character. This allows easy parsing of simple documents directly in a C source file without having to escape double quote characters. Example:
+
+    doc = _WJEParse("{ 'foo': true, 'bar': 'yup' }", '\'');
+
+
 **WJEOpenDocument** - Load a WJElement object from the provided [WJReader](WJReader-API)
 
     WJElement WJEOpenDocument(WJReader reader, char *where, WJELoadCB loadcb, void *data);
