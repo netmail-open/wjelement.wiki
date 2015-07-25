@@ -85,7 +85,7 @@ Document/Element Management
 
 **WJEParse** - Parse the provided JSON document and return the new WJElement
 
-    WJElement WJEParse(j) _WJEParse((j), '"');
+    WJElement WJEParse(const char *json);
     WJElement _WJEParse(const char *json, char quote);
 
 The _WJEParse version can be used to parse a document with a non-standard quote character. This allows easy parsing of simple documents directly in a C source file without having to escape double quote characters. Example:
@@ -108,6 +108,13 @@ If a load callback is provided then it will be called before adding any new chil
 **WJEWriteFILE** - Write a WJElement object to the provided FILE*
 
     void WJEWriteFILE(WJElement document, FILE* fd);
+
+
+**WJEWriteMEM** - Allocate and write to a string
+
+    char * WJEWriteMEM(WJElement document, XplBool pretty, size_t maxlength);
+
+WJEWriteMEM() allocates and returns a string containing the document. A maxlength of 0 means the string may be of unlimited length. The returned string must be freed with MemFree by the consumer. 
 
 
 **WJECloseDocument** - Destroy a WJElement object
