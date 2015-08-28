@@ -170,10 +170,13 @@ In cases where a direct child of the WJElement is needed, **WJEChild** may be mo
     XplBool _WJEBool(WJElement container, char *path, WJEAction action, WJElement *last, XplBool value);
 
 
-**WJEString** - Access a string element
+**WJEString, WJEStringN** - Access a string element
 
     char * WJEString(WJElement container, char *path, WJEAction action, char *value);
     char * _WJEString(WJElement container, char *path, WJEAction action, WJElement *last, char *value);
+
+    char * WJEStringN(WJElement container, char *path, WJEAction action, char *value, size_t len);
+    char * _WJEStringN(WJElement container, char *path, WJEAction action, WJElement *last, char *value, size_t len);
 
 
 **WJEObject** - Access an object element
@@ -222,6 +225,28 @@ In cases where a direct child of the WJElement is needed, **WJEChild** may be mo
 
     double WJEDouble(WJElement container, char *path, WJEAction action, double value);
     double _WJEDouble(WJElement container, char *path, WJEAction action, WJElement *last, double value);
+
+
+**WJE...F variants** - Format-capable versions of element functions
+
+The following functions...
+
+- WJEGetF
+- WJEBoolF
+- WJEStringF
+- WJEStringNF
+- WJEObjectF
+- WJEArrayF
+- WJENullF
+- WJEInt32F
+- WJEUInt32F
+- WJEInt64F
+- WJEUInt64F
+- WJEDoubleF
+
+...are identical to the non F variants except that the path argument has been moved to the end and is used as a format string. For example if you need a value by index, and that index is stored in the variable x:
+
+    val = WJENumberF(doc, WJE_GET, NULL, 0, "foo[%d]", x);
 
 
 **WJEChild** - Find, create or update an element by name instead of path. This allows access to elements that would be difficult to reference by path.  No selector syntax is used, so only direct children of the element can be found.
