@@ -130,6 +130,8 @@ WJECloseDocument is also used to delete/remove an item from a parent document: W
 
 If a copy callback is provided, then it will be called with each element in order to allow filtered copying on an element-by-element basis, using any criteria.
 
+WJECopyDocument is normally used to create a new copy or to populate a new, empty document, but that is not required or enforced.  If "to" is already populated, WJEMergeObjects is probably the desired function for copying in other contents.
+
 
 **WJEDettach** - Remove a WJElement from it's parent (and siblings)
 
