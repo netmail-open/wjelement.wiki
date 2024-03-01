@@ -10,9 +10,13 @@ WJElement is a very flexible [JSON](http://json.org/) library developed by [Netm
 
 License
 -------
-WJElement and its related libraries may be consumed in any project, open or closed, as outlined by the [GNU Lesser General Public License](http://www.gnu.org/licenses/lgpl.txt) (any version). Include it as-is and link to it from your code, massage it into your own statically-linked package, or use it in ways we haven't thought of. Read the docs/headers, have fun, and if you use it for something awesome, let us know about it! :^)
+WJElement and its related libraries may be consumed in any project, open or closed, as outlined by your choice of licenses:
+- the [GNU General Public License](http://www.gnu.org/licenses/gpl.txt) (any version).
+- the [GNU Lesser General Public License](http://www.gnu.org/licenses/lgpl.txt) (any version).
+- the [Expat License (aka MIT)](https://spdx.org/licenses/MIT.txt).
+Include it as-is and link to it from your code, massage it into your own statically-linked package, or use it in ways we haven't thought of. Read the docs/headers, have fun, and if you use it for something awesome, let us know about it! :^)
 
-Several people have asked about a static library exception for the sake of using WJElement on platforms where the use of user-modified libraries is problematic.  In those cases, we'd appreciate a mention/link in the credits, but go ahead.  You may also be interested in redistributing WJE under an older LGPL version.
+Several people have asked about a static library exception for the sake of using WJElement on platforms where the use of user-modified libraries is problematic.  In those cases, we'd appreciate a mention/link in the credits, but go ahead.  You may also be interested in redistributing WJE under an older LGPL version, or the Expat/MIT license.
 
 API
 ---
@@ -41,5 +45,5 @@ You are free and encouraged to add and contribute features if you are so incline
 
 Contact
 -------
-* Owen Swerkstrom <<owens@netmail.com>> - community/repository front-man, WJElementSchema author
-* Micah N Gorrell &lt;micahg&#64;netmail.com&gt; - primary WJElement, WJReader, WJWriter author
+* Owen Swerkstrom <<oswerkstrom@revealdata.com>> - community/repository admin, WJElementSchema author
+* Micah N Gorrell - primary WJElement, WJReader, WJWriter author
