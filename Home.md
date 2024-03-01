@@ -14,6 +14,7 @@ WJElement and its related libraries may be consumed in any project, open or clos
 - the [GNU General Public License](http://www.gnu.org/licenses/gpl.txt) (any version).
 - the [GNU Lesser General Public License](http://www.gnu.org/licenses/lgpl.txt) (any version).
 - the [Expat License (aka MIT)](https://spdx.org/licenses/MIT.txt).
+
 Include it as-is and link to it from your code, massage it into your own statically-linked package, or use it in ways we haven't thought of. Read the docs/headers, have fun, and if you use it for something awesome, let us know about it! :^)
 
 Several people have asked about a static library exception for the sake of using WJElement on platforms where the use of user-modified libraries is problematic.  In those cases, we'd appreciate a mention/link in the credits, but go ahead.  You may also be interested in redistributing WJE under an older LGPL version, or the Expat/MIT license.
