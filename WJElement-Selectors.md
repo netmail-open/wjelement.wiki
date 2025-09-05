@@ -1,3 +1,5 @@
+**NOTE**: If you need to use keys which contain non-alphanumeric characters, use the WJEChild() function, which does **not** use the selector logic described here.
+
 Elements within the hierarchy of a JSON document can be referenced using a path. Multiple levels of hierarchy can be referenced to find any element below the provided container. The following rules apply to any WJE functions that take a path argument.
 
 A child may be referenced with a alpha-numeric name, or a subscript within square brackets:
